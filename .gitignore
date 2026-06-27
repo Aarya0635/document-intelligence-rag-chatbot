@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Uploaded PDFs
+data/uploads/
+
+# Chroma database
+data/chroma_db/
+
+# Logs
+*.log

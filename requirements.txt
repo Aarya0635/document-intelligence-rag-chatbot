@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+pydantic
+pydantic-settings
+streamlit
+requests
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+pymupdf
+pdfplumber
+langchain-text-splitters
+google-generativeai
